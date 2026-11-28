@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-10-29T06:57:05Z",
+  "updated_at": "2026-11-28T21:49:06Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -974,7 +974,7 @@
       "family": "Gemini",
       "date": "2026-10-01",
       "date_precision": "month",
-      "status": "announced",
+      "status": "released",
       "tier": "flagship",
       "announcement": {
         "url": "https://deepmind.google",
@@ -984,6 +984,16 @@
         "verified": true,
         "verified_at": "2026-10-29T06:57:05Z"
       },
+      "sources": [
+        {
+          "url": "https://deepmind.google/",
+          "title": "Gemini 4 Carbon",
+          "quote": "Gemini 4 Carbon is now available",
+          "retrieved_at": "2026-11-28T21:49:06Z",
+          "verified": true,
+          "verified_at": "2026-11-28T21:49:06Z"
+        }
+      ],
       "scores": []
     },
     {
@@ -1049,6 +1059,44 @@
           }
         }
       ]
+    },
+    {
+      "id": "google-gemini-4-hydrogen",
+      "lab": "google",
+      "name": "Gemini 4 Hydrogen",
+      "family": "Gemini",
+      "date": "2026-11-01",
+      "date_precision": "month",
+      "status": "announced",
+      "tier": "flagship",
+      "announcement": {
+        "url": "https://deepmind.google/",
+        "title": "Gemini 4 Hydrogen",
+        "quote": "Introducing Gemini 4 Hydrogen November 2026 Models",
+        "retrieved_at": "2026-11-28T21:49:06Z",
+        "verified": true,
+        "verified_at": "2026-11-28T21:49:06Z"
+      },
+      "scores": []
+    },
+    {
+      "id": "google-gemini-4-neon",
+      "lab": "google",
+      "name": "Gemini 4 Neon",
+      "family": "Gemini",
+      "date": "2026-11-01",
+      "date_precision": "month",
+      "status": "announced",
+      "tier": "flagship",
+      "announcement": {
+        "url": "https://deepmind.google/",
+        "title": "Gemini 4 Neon",
+        "quote": "Introducing Gemini 4 Neon November 2026 Models",
+        "retrieved_at": "2026-11-28T21:49:06Z",
+        "verified": true,
+        "verified_at": "2026-11-28T21:49:06Z"
+      },
+      "scores": []
     }
   ]
 }
