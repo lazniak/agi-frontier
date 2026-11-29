@@ -1,6 +1,6 @@
 {
   "lab": "openai",
-  "updated_at": "2026-10-27T06:00:13Z",
+  "updated_at": "2026-11-29T21:53:00Z",
   "releases": [
     {
       "id": "openai-gpt-1",
@@ -1950,6 +1950,44 @@
         }
       ],
       "notes": "The page mentions Terminal-Bench 4.0, but the benchmark list provided in the prompt only includes Terminal-Bench 2.0. The score is recorded under the requested benchmark ID."
+    },
+    {
+      "id": "openai-gpt-6.2-astra",
+      "lab": "openai",
+      "name": "GPT-6.2 Astra",
+      "family": "GPT",
+      "date": "2026-11-29",
+      "date_precision": "day",
+      "status": "released",
+      "tier": "flagship",
+      "announcement": {
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+        "title": "GPT-6.2 Astra",
+        "quote": "Starting today, GPT-6.2 Astra and Sol are available to all Plus, Pro, Enterprise, and Edu users in ChatGPT Work and Codex.",
+        "retrieved_at": "2026-11-29T21:53:00Z",
+        "verified": true,
+        "verified_at": "2026-11-29T21:53:00Z"
+      },
+      "scores": []
+    },
+    {
+      "id": "openai-gpt-6.2-sol",
+      "lab": "openai",
+      "name": "GPT-6.2 Sol",
+      "family": "GPT",
+      "date": "2026-11-29",
+      "date_precision": "day",
+      "status": "released",
+      "tier": "mid",
+      "announcement": {
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+        "title": "GPT-6.2 Astra",
+        "quote": "Starting today, GPT-6.2 Astra and Sol are available to all Plus, Pro, Enterprise, and Edu users in ChatGPT Work and Codex.",
+        "retrieved_at": "2026-11-29T21:53:00Z",
+        "verified": true,
+        "verified_at": "2026-11-29T21:53:00Z"
+      },
+      "scores": []
     }
   ]
 }

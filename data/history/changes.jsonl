@@ -1085,3 +1085,5 @@
 {"at":"2026-11-28T21:49:06Z","actor":"worker","lab":"google","release_id":"google-gemini-4-carbon","kind":"status_changed","summary":"announced -> released","source_url":"https://deepmind.google/"}
 {"at":"2026-11-28T21:49:06Z","actor":"worker","lab":"google","release_id":"google-gemini-4-hydrogen","kind":"release_added","summary":"Gemini 4 Hydrogen — announced 2026-11-01","source_url":"https://deepmind.google/"}
 {"at":"2026-11-28T21:49:06Z","actor":"worker","lab":"google","release_id":"google-gemini-4-neon","kind":"release_added","summary":"Gemini 4 Neon — announced 2026-11-01","source_url":"https://deepmind.google/"}
+{"at":"2026-11-29T21:53:00Z","actor":"worker","lab":"openai","release_id":"openai-gpt-6.2-astra","kind":"release_added","summary":"GPT-6.2 Astra — released 2026-11-29","source_url":"https://openai.com/index/introducing-gpt-6-2-astra-sol/"}
+{"at":"2026-11-29T21:53:00Z","actor":"worker","lab":"openai","release_id":"openai-gpt-6.2-sol","kind":"release_added","summary":"GPT-6.2 Sol — released 2026-11-29","source_url":"https://openai.com/index/introducing-gpt-6-2-astra-sol/"}
