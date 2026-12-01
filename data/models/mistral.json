@@ -1,6 +1,6 @@
 {
   "lab": "mistral",
-  "updated_at": "2026-10-13T23:26:17Z",
+  "updated_at": "2026-12-01T22:57:50Z",
   "releases": [
     {
       "id": "mistral-mistral-7b",
@@ -661,6 +661,16 @@
         "verified": true,
         "verified_at": "2026-10-06T20:42:11Z"
       },
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-large-4-oss/",
+          "title": "Mistral Large 4 (Le Chonk)",
+          "quote": "Earlier this month, we released Mistral Large 4 (Le Chonk), our flagship 1-trillion-parameter, natively multimodal model, in public preview.",
+          "retrieved_at": "2026-12-01T22:57:50Z",
+          "verified": true,
+          "verified_at": "2026-12-01T22:57:50Z"
+        }
+      ],
       "scores": [
         {
           "benchmark": "terminal-bench-2",
@@ -687,6 +697,20 @@
             "retrieved_at": "2026-10-13T23:26:17Z",
             "verified": true,
             "verified_at": "2026-10-13T23:26:17Z"
+          }
+        },
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 41,
+          "config": "Terminal-Bench 4.0",
+          "reported_by": "official",
+          "source": {
+            "url": "https://mistral.ai/news/mistral-large-4-oss/",
+            "title": "Mistral Large 4 (Le Chonk)",
+            "quote": "On Terminal-Bench 4.0, Mistral Large 4 improved by 13 percentage points to 41% compared to its public preview",
+            "retrieved_at": "2026-12-01T22:57:50Z",
+            "verified": true,
+            "verified_at": "2026-12-01T22:57:50Z"
           }
         }
       ],

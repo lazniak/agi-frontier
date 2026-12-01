@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-11-28T21:49:06Z",
+  "updated_at": "2026-12-01T22:57:50Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -968,35 +968,6 @@
       "notes": "Available to trusted defenders through the Fairwind Program."
     },
     {
-      "id": "google-gemini-4-carbon",
-      "lab": "google",
-      "name": "Gemini 4 Carbon",
-      "family": "Gemini",
-      "date": "2026-10-01",
-      "date_precision": "month",
-      "status": "released",
-      "tier": "flagship",
-      "announcement": {
-        "url": "https://deepmind.google",
-        "title": "Gemini 4 Carbon",
-        "quote": "Gemini 4 Carbon: Our next frontier model\nOctober 2026 Models",
-        "retrieved_at": "2026-10-29T06:57:05Z",
-        "verified": true,
-        "verified_at": "2026-10-29T06:57:05Z"
-      },
-      "sources": [
-        {
-          "url": "https://deepmind.google/",
-          "title": "Gemini 4 Carbon",
-          "quote": "Gemini 4 Carbon is now available",
-          "retrieved_at": "2026-11-28T21:49:06Z",
-          "verified": true,
-          "verified_at": "2026-11-28T21:49:06Z"
-        }
-      ],
-      "scores": []
-    },
-    {
       "id": "google-nano-banana-2.1",
       "lab": "google",
       "name": "Nano Banana 2.1",
@@ -1080,13 +1051,50 @@
       "scores": []
     },
     {
+      "id": "google-gemini-4-carbon",
+      "lab": "google",
+      "name": "Gemini 4 Carbon",
+      "family": "Gemini",
+      "date": "2026-11-10",
+      "date_precision": "day",
+      "status": "released",
+      "tier": "flagship",
+      "announcement": {
+        "url": "https://deepmind.google",
+        "title": "Gemini 4 Carbon",
+        "quote": "Gemini 4 Carbon: Our next frontier model\nOctober 2026 Models",
+        "retrieved_at": "2026-10-29T06:57:05Z",
+        "verified": true,
+        "verified_at": "2026-10-29T06:57:05Z"
+      },
+      "sources": [
+        {
+          "url": "https://deepmind.google/",
+          "title": "Gemini 4 Carbon",
+          "quote": "Gemini 4 Carbon is now available",
+          "retrieved_at": "2026-11-28T21:49:06Z",
+          "verified": true,
+          "verified_at": "2026-11-28T21:49:06Z"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "title": "Gemini 4 Carbon",
+          "quote": "Gemini 4 Carbon is now available\nNov 10, 2026",
+          "retrieved_at": "2026-12-01T22:57:50Z",
+          "verified": true,
+          "verified_at": "2026-12-01T22:57:50Z"
+        }
+      ],
+      "scores": []
+    },
+    {
       "id": "google-gemini-4-neon",
       "lab": "google",
       "name": "Gemini 4 Neon",
       "family": "Gemini",
-      "date": "2026-11-01",
-      "date_precision": "month",
-      "status": "announced",
+      "date": "2026-11-18",
+      "date_precision": "day",
+      "status": "released",
       "tier": "flagship",
       "announcement": {
         "url": "https://deepmind.google/",
@@ -1096,7 +1104,45 @@
         "verified": true,
         "verified_at": "2026-11-28T21:49:06Z"
       },
-      "scores": []
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "title": "Gemini 4 Neon",
+          "quote": "Today, we’re introducing Gemini 4 Neon — bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.",
+          "retrieved_at": "2026-12-01T22:57:50Z",
+          "verified": true,
+          "verified_at": "2026-12-01T22:57:50Z"
+        }
+      ],
+      "scores": [
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 70.5,
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "title": "Gemini 4 Neon",
+            "quote": "On scientific and mathematical reasoning, spanning quantitative analysis, mathematics, and technical research problems, Neon is best in class on Terminal-Bench Science (70.5%), RiemannBench (84.0%), and HLE-Diamond (71.3%).",
+            "retrieved_at": "2026-12-01T22:57:50Z",
+            "verified": true,
+            "verified_at": "2026-12-01T22:57:50Z"
+          }
+        },
+        {
+          "benchmark": "hle",
+          "value": 71.3,
+          "config": "text-only",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "title": "Gemini 4 Neon",
+            "quote": "On scientific and mathematical reasoning, spanning quantitative analysis, mathematics, and technical research problems, Neon is best in class on Terminal-Bench Science (70.5%), RiemannBench (84.0%), and HLE-Diamond (71.3%).",
+            "retrieved_at": "2026-12-01T22:57:50Z",
+            "verified": true,
+            "verified_at": "2026-12-01T22:57:50Z"
+          }
+        }
+      ]
     }
   ]
 }
