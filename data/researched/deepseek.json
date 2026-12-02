@@ -1,5 +1,48 @@
 {
   "lab": "deepseek",
-  "updated_at": "2026-11-25T22:34:06Z",
-  "releases": []
+  "updated_at": "2026-12-02T23:06:08Z",
+  "releases": [
+    {
+      "id": "deepseek-deepseek-v4-pro",
+      "lab": "deepseek",
+      "name": "DeepSeek-V4-Pro",
+      "family": "DeepSeek-V4",
+      "date": "2026-08-13",
+      "date_precision": "day",
+      "status": "released",
+      "origin": "researcher",
+      "announcement": {
+        "url": "https://api-docs.deepseek.com/updates/",
+        "title": "DeepSeek-V4-Pro-0813",
+        "quote": "The GA release of DeepSeek-V4-Pro has been rolled out on the APP, Web, and API.",
+        "retrieved_at": "2026-12-02T23:06:08Z",
+        "verified": true,
+        "verified_at": "2026-12-02T23:06:08Z"
+      },
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/updates/",
+          "quote": "The GA release of DeepSeek-V4-Pro has been rolled out on the APP, Web, and API.",
+          "retrieved_at": "2026-12-02T23:06:08Z",
+          "verified": true,
+          "verified_at": "2026-12-02T23:06:08Z"
+        }
+      ],
+      "scores": [
+        {
+          "benchmark": "hle",
+          "value": 42.7,
+          "config": "wo tools",
+          "reported_by": "official",
+          "source": {
+            "url": "https://api-docs.deepseek.com/updates/",
+            "quote": "HLE (wo / w tools): 42.7/60.0",
+            "retrieved_at": "2026-12-02T23:06:08Z",
+            "verified": true,
+            "verified_at": "2026-12-02T23:06:08Z"
+          }
+        }
+      ]
+    }
+  ]
 }
