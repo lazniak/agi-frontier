@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-12-01T22:57:50Z",
+  "updated_at": "2026-12-02T23:05:24Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -1140,6 +1140,48 @@
             "retrieved_at": "2026-12-01T22:57:50Z",
             "verified": true,
             "verified_at": "2026-12-01T22:57:50Z"
+          }
+        },
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 70.5,
+          "config": "Terminal-Bench Science",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "title": "Gemini 4 Neon",
+            "quote": "On scientific and mathematical reasoning, spanning quantitative analysis, mathematics, and technical research problems, Neon is best in class on Terminal-Bench Science (70.5%), RiemannBench (84.0%), and HLE-Diamond (71.3%).",
+            "retrieved_at": "2026-12-02T23:05:24Z",
+            "verified": true,
+            "verified_at": "2026-12-02T23:05:24Z"
+          }
+        },
+        {
+          "benchmark": "hle",
+          "value": 71.3,
+          "config": "HLE-Diamond",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "title": "Gemini 4 Neon",
+            "quote": "On scientific and mathematical reasoning, spanning quantitative analysis, mathematics, and technical research problems, Neon is best in class on Terminal-Bench Science (70.5%), RiemannBench (84.0%), and HLE-Diamond (71.3%).",
+            "retrieved_at": "2026-12-02T23:05:24Z",
+            "verified": true,
+            "verified_at": "2026-12-02T23:05:24Z"
+          }
+        },
+        {
+          "benchmark": "swe-bench-verified",
+          "value": 39,
+          "config": "Google Antigravity",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "title": "Gemini 4 Neon",
+            "quote": "On SWE-sweep, it already leads on the mini-SWE harness (12.8%) and more than triples to a state-of-the-art 39.0% in Google Antigravity showing what the Antigravity harness unlocks.",
+            "retrieved_at": "2026-12-02T23:05:24Z",
+            "verified": true,
+            "verified_at": "2026-12-02T23:05:24Z"
           }
         }
       ]

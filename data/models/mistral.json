@@ -1,6 +1,6 @@
 {
   "lab": "mistral",
-  "updated_at": "2026-12-01T22:57:50Z",
+  "updated_at": "2026-12-02T23:05:24Z",
   "releases": [
     {
       "id": "mistral-mistral-7b",
@@ -711,6 +711,19 @@
             "retrieved_at": "2026-12-01T22:57:50Z",
             "verified": true,
             "verified_at": "2026-12-01T22:57:50Z"
+          }
+        },
+        {
+          "benchmark": "browsecomp",
+          "value": 84.5,
+          "reported_by": "official",
+          "source": {
+            "url": "https://mistral.ai/news/mistral-large-4-oss/",
+            "title": "Mistral Large 4 (Le Chonk)",
+            "quote": "Our RL pipeline enabled us to reach 84.5% on BrowseComp (starting from an SFT checkpoint that was achieving 75%).",
+            "retrieved_at": "2026-12-02T23:05:24Z",
+            "verified": true,
+            "verified_at": "2026-12-02T23:05:24Z"
           }
         }
       ],
