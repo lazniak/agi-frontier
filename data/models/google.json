@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-12-02T23:05:24Z",
+  "updated_at": "2026-12-04T23:31:59Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -1182,6 +1182,19 @@
             "retrieved_at": "2026-12-02T23:05:24Z",
             "verified": true,
             "verified_at": "2026-12-02T23:05:24Z"
+          }
+        },
+        {
+          "benchmark": "hle",
+          "value": 71.3,
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "title": "Gemini 4 Neon",
+            "quote": "On scientific and mathematical reasoning, spanning quantitative analysis, mathematics, and technical research problems, Neon is best in class on Terminal-Bench Science (70.5%), RiemannBench (84.0%), and HLE-Diamond (71.3%).",
+            "retrieved_at": "2026-12-04T23:31:59Z",
+            "verified": true,
+            "verified_at": "2026-12-04T23:31:59Z"
           }
         }
       ]
