@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-12-04T23:31:59Z",
+  "updated_at": "2026-12-06T00:03:37Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -1032,25 +1032,6 @@
       ]
     },
     {
-      "id": "google-gemini-4-hydrogen",
-      "lab": "google",
-      "name": "Gemini 4 Hydrogen",
-      "family": "Gemini",
-      "date": "2026-11-01",
-      "date_precision": "month",
-      "status": "announced",
-      "tier": "flagship",
-      "announcement": {
-        "url": "https://deepmind.google/",
-        "title": "Gemini 4 Hydrogen",
-        "quote": "Introducing Gemini 4 Hydrogen November 2026 Models",
-        "retrieved_at": "2026-11-28T21:49:06Z",
-        "verified": true,
-        "verified_at": "2026-11-28T21:49:06Z"
-      },
-      "scores": []
-    },
-    {
       "id": "google-gemini-4-carbon",
       "lab": "google",
       "name": "Gemini 4 Carbon",
@@ -1086,6 +1067,64 @@
         }
       ],
       "scores": []
+    },
+    {
+      "id": "google-gemini-4-hydrogen",
+      "lab": "google",
+      "name": "Gemini 4 Hydrogen",
+      "family": "Gemini",
+      "date": "2026-11-12",
+      "date_precision": "day",
+      "status": "released",
+      "tier": "flagship",
+      "announcement": {
+        "url": "https://deepmind.google/",
+        "title": "Gemini 4 Hydrogen",
+        "quote": "Introducing Gemini 4 Hydrogen November 2026 Models",
+        "retrieved_at": "2026-11-28T21:49:06Z",
+        "verified": true,
+        "verified_at": "2026-11-28T21:49:06Z"
+      },
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "title": "Gemini 4 Hydrogen",
+          "quote": "Today, we’re introducing Gemini 4 Hydrogen, bringing cutting-edge intelligence to everyone — with speed and efficiency for everyday coding and agentic workflows.",
+          "retrieved_at": "2026-12-06T00:03:37Z",
+          "verified": true,
+          "verified_at": "2026-12-06T00:03:37Z"
+        }
+      ],
+      "scores": [
+        {
+          "benchmark": "swe-bench-verified",
+          "value": 57,
+          "config": "Terminal-Bench 4.1",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+            "title": "Gemini 4 Hydrogen",
+            "quote": "finishing tasks 2.5 times faster at its high default setting while more than tripling Terminal-Bench 4.1 scores (57% vs. 18.2%)",
+            "retrieved_at": "2026-12-06T00:03:37Z",
+            "verified": true,
+            "verified_at": "2026-12-06T00:03:37Z"
+          }
+        },
+        {
+          "benchmark": "hle",
+          "value": 58.8,
+          "config": "HLE-Diamond",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+            "title": "Gemini 4 Hydrogen",
+            "quote": "For deep domain reasoning and analysis, it leads its class on HLE-Diamond (58.8%)",
+            "retrieved_at": "2026-12-06T00:03:37Z",
+            "verified": true,
+            "verified_at": "2026-12-06T00:03:37Z"
+          }
+        }
+      ]
     },
     {
       "id": "google-gemini-4-neon",

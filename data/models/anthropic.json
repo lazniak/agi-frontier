@@ -1,6 +1,6 @@
 {
   "lab": "anthropic",
-  "updated_at": "2026-12-03T23:22:01Z",
+  "updated_at": "2026-12-06T00:03:37Z",
   "releases": [
     {
       "id": "anthropic-claude-1.3",
@@ -1527,6 +1527,48 @@
             "verified": true,
             "verified_at": "2026-12-03T23:22:01Z"
           }
+        },
+        {
+          "benchmark": "swe-bench-verified",
+          "value": 69.9,
+          "config": "Agentic coding FrontierSWE v2",
+          "reported_by": "official",
+          "source": {
+            "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+            "title": "Claude Mythos 5.2",
+            "quote": "Agentic coding FrontierSWE v2 69.9%",
+            "retrieved_at": "2026-12-06T00:03:37Z",
+            "verified": true,
+            "verified_at": "2026-12-06T00:03:37Z"
+          }
+        },
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 74.6,
+          "config": "Agentic scientific research Terminal-Bench-Science 0.1",
+          "reported_by": "official",
+          "source": {
+            "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+            "title": "Claude Mythos 5.2",
+            "quote": "Agentic scientific research Terminal-Bench-Science 0.1 74.6% 75.3% (Mythos 5.2)",
+            "retrieved_at": "2026-12-06T00:03:37Z",
+            "verified": true,
+            "verified_at": "2026-12-06T00:03:37Z"
+          }
+        },
+        {
+          "benchmark": "hle",
+          "value": 74.2,
+          "config": "text-only",
+          "reported_by": "official",
+          "source": {
+            "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+            "title": "Claude Mythos 5.2",
+            "quote": "Multidisciplinary reasoning Humanity’s Last Exam (with tools) 74.2%",
+            "retrieved_at": "2026-12-06T00:03:37Z",
+            "verified": true,
+            "verified_at": "2026-12-06T00:03:37Z"
+          }
         }
       ]
     },
@@ -1573,6 +1615,20 @@
             "retrieved_at": "2026-12-01T22:57:50Z",
             "verified": true,
             "verified_at": "2026-12-01T22:57:50Z"
+          }
+        },
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 75.3,
+          "config": "Agentic scientific research Terminal-Bench-Science 0.1",
+          "reported_by": "official",
+          "source": {
+            "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+            "title": "Claude Mythos 5.2",
+            "quote": "Agentic scientific research Terminal-Bench-Science 0.1 74.6% 75.3% (Mythos 5.2)",
+            "retrieved_at": "2026-12-06T00:03:37Z",
+            "verified": true,
+            "verified_at": "2026-12-06T00:03:37Z"
           }
         }
       ],

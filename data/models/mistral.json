@@ -1,6 +1,6 @@
 {
   "lab": "mistral",
-  "updated_at": "2026-12-02T23:05:24Z",
+  "updated_at": "2026-12-06T00:03:37Z",
   "releases": [
     {
       "id": "mistral-mistral-7b",
@@ -724,6 +724,20 @@
             "retrieved_at": "2026-12-02T23:05:24Z",
             "verified": true,
             "verified_at": "2026-12-02T23:05:24Z"
+          }
+        },
+        {
+          "benchmark": "swe-bench-verified",
+          "value": 19.7,
+          "config": "FrontierCode 2.0",
+          "reported_by": "official",
+          "source": {
+            "url": "https://mistral.ai/news/mistral-large-4-oss/",
+            "title": "Mistral Large 4 (le Chonk)",
+            "quote": "On Cognition's private FrontierCode 2.0 benchmark, which assesses end-to-end code quality and whether a repository maintainer would merge the agent's change, Mistral Large 4 leads with a score of 19.7%.",
+            "retrieved_at": "2026-12-06T00:03:37Z",
+            "verified": true,
+            "verified_at": "2026-12-06T00:03:37Z"
           }
         }
       ],
