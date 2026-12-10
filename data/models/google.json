@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-12-09T00:42:22Z",
+  "updated_at": "2026-12-10T01:38:56Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -1122,6 +1122,20 @@
             "retrieved_at": "2026-12-06T00:03:37Z",
             "verified": true,
             "verified_at": "2026-12-06T00:03:37Z"
+          }
+        },
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 57,
+          "config": "Terminal-Bench 4.1",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+            "title": "Gemini 4 Hydrogen",
+            "quote": "finishing tasks 2.5 times faster at its high default setting while more than tripling Terminal-Bench 4.1 scores (57% vs. 18.2%)",
+            "retrieved_at": "2026-12-10T01:38:56Z",
+            "verified": true,
+            "verified_at": "2026-12-10T01:38:56Z"
           }
         }
       ]

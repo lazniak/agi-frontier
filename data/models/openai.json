@@ -1,6 +1,6 @@
 {
   "lab": "openai",
-  "updated_at": "2026-11-29T21:53:00Z",
+  "updated_at": "2026-12-10T01:38:56Z",
   "releases": [
     {
       "id": "openai-gpt-1",
@@ -1968,7 +1968,22 @@
         "verified": true,
         "verified_at": "2026-11-29T21:53:00Z"
       },
-      "scores": []
+      "scores": [
+        {
+          "benchmark": "mmmu",
+          "value": 62.5,
+          "config": "MMMU-Pro",
+          "reported_by": "official",
+          "source": {
+            "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+            "title": "GPT-6.2 Sol",
+            "quote": "GPT-6.2 Astra sets a new high, answering 62.5% of questions correctly on all five independent attempts.",
+            "retrieved_at": "2026-12-10T01:38:56Z",
+            "verified": true,
+            "verified_at": "2026-12-10T01:38:56Z"
+          }
+        }
+      ]
     },
     {
       "id": "openai-gpt-6.2-sol",
