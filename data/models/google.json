@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-12-10T01:38:56Z",
+  "updated_at": "2026-12-12T02:02:41Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -1136,6 +1136,20 @@
             "retrieved_at": "2026-12-10T01:38:56Z",
             "verified": true,
             "verified_at": "2026-12-10T01:38:56Z"
+          }
+        },
+        {
+          "benchmark": "mmmu",
+          "value": 53.4,
+          "config": "Multimodal Knowledge Agent (MKA) benchmark",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+            "title": "Gemini 4 Hydrogen",
+            "quote": "It outperforms other models on the new Multimodal Knowledge Agent (MKA) benchmark (53.4%) for end-to-end agentic knowledge work over complex visual files",
+            "retrieved_at": "2026-12-12T02:02:41Z",
+            "verified": true,
+            "verified_at": "2026-12-12T02:02:41Z"
           }
         }
       ]

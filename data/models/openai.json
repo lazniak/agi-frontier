@@ -1,6 +1,6 @@
 {
   "lab": "openai",
-  "updated_at": "2026-12-10T01:38:56Z",
+  "updated_at": "2026-12-12T02:02:41Z",
   "releases": [
     {
       "id": "openai-gpt-1",
@@ -2003,6 +2003,40 @@
         "verified_at": "2026-11-29T21:53:00Z"
       },
       "scores": []
+    },
+    {
+      "id": "openai-gpt-6.3-astra",
+      "lab": "openai",
+      "name": "GPT-6.3 Astra",
+      "family": "GPT",
+      "date": "2026-12-12",
+      "date_precision": "day",
+      "status": "released",
+      "tier": "flagship",
+      "announcement": {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "title": "GPT-6.3 Astra",
+        "quote": "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt-6.3-astra .",
+        "retrieved_at": "2026-12-12T02:02:41Z",
+        "verified": true,
+        "verified_at": "2026-12-12T02:02:41Z"
+      },
+      "scores": [
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 67.3,
+          "config": "Terminal-Bench 4.1",
+          "reported_by": "official",
+          "source": {
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+            "title": "GPT-6.3 Astra",
+            "quote": "Terminal-Bench 4.1\n\nAgentic coding\n\n67.3%\n\n$4.40",
+            "retrieved_at": "2026-12-12T02:02:41Z",
+            "verified": true,
+            "verified_at": "2026-12-12T02:02:41Z"
+          }
+        }
+      ]
     }
   ]
 }
