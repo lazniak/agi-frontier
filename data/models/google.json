@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-12-12T02:02:41Z",
+  "updated_at": "2026-12-16T03:16:06Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -1276,6 +1276,20 @@
             "retrieved_at": "2026-12-09T00:42:22Z",
             "verified": true,
             "verified_at": "2026-12-09T00:42:22Z"
+          }
+        },
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 65.2,
+          "config": "4.1",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "title": "Gemini 4 Neon",
+            "quote": "with a score of 65.2% on Terminal-Bench 4.1",
+            "retrieved_at": "2026-12-16T03:16:06Z",
+            "verified": true,
+            "verified_at": "2026-12-16T03:16:06Z"
           }
         }
       ]
