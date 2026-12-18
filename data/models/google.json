@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-12-17T04:07:19Z",
+  "updated_at": "2026-12-18T04:14:36Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -1307,6 +1307,26 @@
           }
         }
       ]
+    },
+    {
+      "id": "google-gemini-titanium",
+      "lab": "google",
+      "name": "Gemini Titanium",
+      "family": "Gemini",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "status": "released",
+      "tier": "flagship",
+      "announcement": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "title": "Gemini Titanium",
+        "quote": "Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "retrieved_at": "2026-12-18T04:14:36Z",
+        "verified": true,
+        "verified_at": "2026-12-18T04:14:36Z"
+      },
+      "scores": [],
+      "notes": "The page mentions several benchmarks (SEC-bench Pro, ExploitBench PLUS, ExploitBench V8, WebExploitBench v1.2, CWE-Bench v2, SRE-Bench, PostExploitBench, Cyber Range Investigation, Gray Swan’s Indirect Prompt Injection Benchmark 1.0/2.0) but none of these are in the provided benchmark basket."
     }
   ]
 }
