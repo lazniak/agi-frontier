@@ -1,6 +1,6 @@
 {
   "lab": "openai",
-  "updated_at": "2026-12-12T02:02:41Z",
+  "updated_at": "2026-12-19T04:24:20Z",
   "releases": [
     {
       "id": "openai-gpt-1",
@@ -2021,6 +2021,17 @@
         "verified": true,
         "verified_at": "2026-12-12T02:02:41Z"
       },
+      "sources": [
+        {
+          "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+          "title": "GPT-6.3 Astra",
+          "quote": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "retrieved_at": "2026-12-19T04:24:20Z",
+          "verified": true,
+          "verified_at": "2026-12-19T04:24:20Z",
+          "via": "r.jina.ai"
+        }
+      ],
       "scores": [
         {
           "benchmark": "terminal-bench-2",
@@ -2034,6 +2045,20 @@
             "retrieved_at": "2026-12-12T02:02:41Z",
             "verified": true,
             "verified_at": "2026-12-12T02:02:41Z"
+          }
+        },
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 67.3,
+          "reported_by": "official",
+          "source": {
+            "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+            "title": "GPT-6.3 Astra",
+            "quote": "Terminal-Bench 4.1 | **67.3%**",
+            "retrieved_at": "2026-12-19T04:24:20Z",
+            "verified": true,
+            "verified_at": "2026-12-19T04:24:20Z",
+            "via": "r.jina.ai"
           }
         }
       ]
