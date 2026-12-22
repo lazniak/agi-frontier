@@ -1,6 +1,6 @@
 {
   "lab": "anthropic",
-  "updated_at": "2026-12-18T04:14:36Z",
+  "updated_at": "2026-12-22T06:21:08Z",
   "releases": [
     {
       "id": "anthropic-claude-1.3",
@@ -1647,6 +1647,76 @@
         }
       ],
       "notes": "Claude Fable and Claude Mythos are the same underlying model."
+    },
+    {
+      "id": "anthropic-claude-opus-5.6",
+      "lab": "anthropic",
+      "name": "Claude Opus 5.6",
+      "family": "Claude Opus",
+      "date": "2026-12-21",
+      "date_precision": "day",
+      "status": "released",
+      "tier": "flagship",
+      "announcement": {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "title": "Claude Opus 5.6",
+        "quote": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+        "retrieved_at": "2026-12-22T06:21:08Z",
+        "verified": true,
+        "verified_at": "2026-12-22T06:21:08Z"
+      },
+      "scores": [
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 73,
+          "config": "Terminal-Bench 4.1",
+          "reported_by": "official",
+          "source": {
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "title": "Claude Opus 5.6",
+            "quote": "Agentic coding Terminal-Bench 4.1 73.0%",
+            "retrieved_at": "2026-12-22T06:21:08Z",
+            "verified": true,
+            "verified_at": "2026-12-22T06:21:08Z"
+          }
+        }
+      ],
+      "notes": "The page refers to Terminal-Bench 4.1 in the benchmark table."
+    },
+    {
+      "id": "anthropic-claude-sonnet-5.6",
+      "lab": "anthropic",
+      "name": "Claude Sonnet 5.6",
+      "family": "Claude Sonnet",
+      "date": "2026-12-21",
+      "date_precision": "day",
+      "status": "released",
+      "tier": "mid",
+      "announcement": {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "title": "Claude Opus 5.6",
+        "quote": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+        "retrieved_at": "2026-12-22T06:21:08Z",
+        "verified": true,
+        "verified_at": "2026-12-22T06:21:08Z"
+      },
+      "scores": [
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 67.9,
+          "config": "Terminal-Bench 4.1",
+          "reported_by": "official",
+          "source": {
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "title": "Claude Opus 5.6",
+            "quote": "Agentic coding Terminal-Bench 4.1 67.9%",
+            "retrieved_at": "2026-12-22T06:21:08Z",
+            "verified": true,
+            "verified_at": "2026-12-22T06:21:08Z"
+          }
+        }
+      ],
+      "notes": "The page refers to Terminal-Bench 4.1 in the benchmark table."
     }
   ]
 }
