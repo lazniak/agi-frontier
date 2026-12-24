@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-12-19T04:24:20Z",
+  "updated_at": "2026-12-24T06:46:39Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -1325,7 +1325,22 @@
         "verified": true,
         "verified_at": "2026-12-18T04:14:36Z"
       },
-      "scores": [],
+      "scores": [
+        {
+          "benchmark": "swe-bench-pro",
+          "value": 92.2,
+          "config": "pass@1",
+          "reported_by": "official",
+          "source": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+            "title": "Gemini Titanium",
+            "quote": "On SEC-bench Pro , Titanium sets a new standard, achieving a leading 92.2% pass@1 score.",
+            "retrieved_at": "2026-12-24T06:46:39Z",
+            "verified": true,
+            "verified_at": "2026-12-24T06:46:39Z"
+          }
+        }
+      ],
       "notes": "The page mentions several benchmarks (SEC-bench Pro, ExploitBench PLUS, ExploitBench V8, WebExploitBench v1.2, CWE-Bench v2, SRE-Bench, PostExploitBench, Cyber Range Investigation, Gray Swan’s Indirect Prompt Injection Benchmark 1.0/2.0) but none of these are in the provided benchmark basket."
     },
     {
