@@ -1,6 +1,6 @@
 {
   "lab": "openai",
-  "updated_at": "2026-12-19T04:24:20Z",
+  "updated_at": "2026-12-25T07:06:11Z",
   "releases": [
     {
       "id": "openai-gpt-1",
@@ -2062,6 +2062,25 @@
           }
         }
       ]
+    },
+    {
+      "id": "openai-gpt-6.2-cyber",
+      "lab": "openai",
+      "name": "GPT-6.2 Cyber",
+      "family": "GPT",
+      "date": "2026-12-21",
+      "date_precision": "day",
+      "status": "released",
+      "tier": "flagship",
+      "announcement": {
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "title": "GPT-6.2 Cyber",
+        "quote": "OpenAI December 21, 2026\nProduct Security Safety and Alignment\nIntroducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "retrieved_at": "2026-12-25T07:06:11Z",
+        "verified": true,
+        "verified_at": "2026-12-25T07:06:11Z"
+      },
+      "scores": []
     }
   ]
 }
