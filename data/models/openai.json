@@ -1,6 +1,6 @@
 {
   "lab": "openai",
-  "updated_at": "2026-12-25T07:06:11Z",
+  "updated_at": "2026-12-29T22:29:25Z",
   "releases": [
     {
       "id": "openai-gpt-1",
@@ -2080,7 +2080,32 @@
         "verified": true,
         "verified_at": "2026-12-25T07:06:11Z"
       },
-      "scores": []
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+          "quote": "OpenAI December 21, 2026 Product Security Safety and Alignment Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "retrieved_at": "2026-12-29T22:29:25Z",
+          "verified": true,
+          "verified_at": "2026-12-29T22:29:25Z"
+        }
+      ],
+      "scores": [
+        {
+          "benchmark": "terminal-bench-2",
+          "value": 82.7,
+          "config": "ExploitBench Plus",
+          "reported_by": "official",
+          "source": {
+            "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+            "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+            "quote": "On ExploitBench Plus ⁠ (opens in a new window) , GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases",
+            "retrieved_at": "2026-12-29T22:29:25Z",
+            "verified": true,
+            "verified_at": "2026-12-29T22:29:25Z"
+          }
+        }
+      ]
     }
   ]
 }
