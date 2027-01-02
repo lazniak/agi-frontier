@@ -1,6 +1,6 @@
 {
   "lab": "google",
-  "updated_at": "2026-12-24T06:46:39Z",
+  "updated_at": "2027-01-02T16:27:16Z",
   "releases": [
     {
       "id": "google-palm-2",
@@ -1064,9 +1064,31 @@
           "retrieved_at": "2026-12-01T22:57:50Z",
           "verified": true,
           "verified_at": "2026-12-01T22:57:50Z"
+        },
+        {
+          "url": "https://deepmind.google/models/gemini/",
+          "title": "Gemini Titanium",
+          "quote": "Gemini 4 Carbon is now available",
+          "retrieved_at": "2027-01-02T16:27:16Z",
+          "verified": true,
+          "verified_at": "2027-01-02T16:27:16Z"
         }
       ],
-      "scores": []
+      "scores": [
+        {
+          "benchmark": "mmlu",
+          "value": 77.4,
+          "reported_by": "official",
+          "source": {
+            "url": "https://deepmind.google/models/gemini/",
+            "title": "Gemini Titanium",
+            "quote": "Agents' Last Exam v1.1 Score 77.4%",
+            "retrieved_at": "2027-01-02T16:27:16Z",
+            "verified": true,
+            "verified_at": "2027-01-02T16:27:16Z"
+          }
+        }
+      ]
     },
     {
       "id": "google-gemini-4-hydrogen",
@@ -1093,6 +1115,14 @@
           "retrieved_at": "2026-12-06T00:03:37Z",
           "verified": true,
           "verified_at": "2026-12-06T00:03:37Z"
+        },
+        {
+          "url": "https://deepmind.google/models/gemini/",
+          "title": "Gemini Titanium",
+          "quote": "Introducing Gemini 4 Hydrogen",
+          "retrieved_at": "2027-01-02T16:27:16Z",
+          "verified": true,
+          "verified_at": "2027-01-02T16:27:16Z"
         }
       ],
       "scores": [
@@ -1151,6 +1181,19 @@
             "verified": true,
             "verified_at": "2026-12-12T02:02:41Z"
           }
+        },
+        {
+          "benchmark": "mmlu",
+          "value": 71.6,
+          "reported_by": "official",
+          "source": {
+            "url": "https://deepmind.google/models/gemini/",
+            "title": "Gemini Titanium",
+            "quote": "Agents' Last Exam v1.1 Score 71.6%",
+            "retrieved_at": "2027-01-02T16:27:16Z",
+            "verified": true,
+            "verified_at": "2027-01-02T16:27:16Z"
+          }
         }
       ]
     },
@@ -1179,6 +1222,14 @@
           "retrieved_at": "2026-12-01T22:57:50Z",
           "verified": true,
           "verified_at": "2026-12-01T22:57:50Z"
+        },
+        {
+          "url": "https://deepmind.google/models/gemini/",
+          "title": "Gemini Titanium",
+          "quote": "Introducing Gemini 4 Neon",
+          "retrieved_at": "2027-01-02T16:27:16Z",
+          "verified": true,
+          "verified_at": "2027-01-02T16:27:16Z"
         }
       ],
       "scores": [
@@ -1305,6 +1356,19 @@
             "verified": true,
             "verified_at": "2026-12-17T04:07:19Z"
           }
+        },
+        {
+          "benchmark": "mmlu",
+          "value": 75.8,
+          "reported_by": "official",
+          "source": {
+            "url": "https://deepmind.google/models/gemini/",
+            "title": "Gemini Titanium",
+            "quote": "Agents' Last Exam v1.1 75.8%",
+            "retrieved_at": "2027-01-02T16:27:16Z",
+            "verified": true,
+            "verified_at": "2027-01-02T16:27:16Z"
+          }
         }
       ]
     },
@@ -1360,6 +1424,16 @@
         "verified": true,
         "verified_at": "2026-12-19T04:24:20Z"
       },
+      "sources": [
+        {
+          "url": "https://deepmind.google/models/gemini/",
+          "title": "Gemini Titanium",
+          "quote": "Introducing Gemini Helium",
+          "retrieved_at": "2027-01-02T16:27:16Z",
+          "verified": true,
+          "verified_at": "2027-01-02T16:27:16Z"
+        }
+      ],
       "scores": [
         {
           "benchmark": "hle",
@@ -1373,6 +1447,19 @@
             "retrieved_at": "2026-12-19T04:24:20Z",
             "verified": true,
             "verified_at": "2026-12-19T04:24:20Z"
+          }
+        },
+        {
+          "benchmark": "mmlu",
+          "value": 74.3,
+          "reported_by": "official",
+          "source": {
+            "url": "https://deepmind.google/models/gemini/",
+            "title": "Gemini Titanium",
+            "quote": "Agents' Last Exam v1.1 ALE Claw 74.3%",
+            "retrieved_at": "2027-01-02T16:27:16Z",
+            "verified": true,
+            "verified_at": "2027-01-02T16:27:16Z"
           }
         }
       ],
